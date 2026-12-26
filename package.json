@@ -1,0 +1,16 @@
+{
+  "name": "route-oop-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Solutions for the three OOP tasks in the Route Mobile Development Diploma assignment",
+  "scripts": {
+    "build": "tsc",
+    "task1": "node dist/task1-geometric/index.js",
+    "task2": "node dist/task2-person/index.js",
+    "task3": "node dist/task3-shapes/index.js",
+    "start": "npm run build && npm run task1 && npm run task2 && npm run task3"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
